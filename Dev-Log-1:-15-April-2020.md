@@ -28,7 +28,7 @@ Here I've compiled a list of the mechanics which are central to Fossil Fuel, whi
 
 * More interesting terrain with peaks and valleys
 
-* Visual Clarity in Vertical Slice Movement (line renderers and/or shaders on terrain)
+* Visual Clarity in Vertical Slice Movement (boundary lines, line renderers and/or shaders on terrain)
 
 * Movement Limit for Grid-Based Movement
 
