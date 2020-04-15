@@ -26,7 +26,7 @@ Here I've compiled a list of the mechanics which are central to Fossil Fuel, whi
 
 * Terrain Destruction Polish
 
-* Visual Clarity in Vertical Slice Movement (line renderers and/or shader work)
+* Visual Clarity in Vertical Slice Movement (line renderers and/or shaders on terrain)
 
 * Movement Limit for Grid-Based Movement
 
