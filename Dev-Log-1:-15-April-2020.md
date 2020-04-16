@@ -18,7 +18,21 @@ Here I've compiled a list of the mechanics which are central to Fossil Fuel, whi
 
 * **Various Weapon Choices:** This feature is not yet implemented for the vertical slice, with the only weapon available being the classic rocket launcher. Later on, weapon choice will add to the incentives for players to move wisely and cause as much damage as possible, with grenades, cluster bombs, and more planned.
 
-* **Programming Patterns:** Beyond the gameplay mechanics, this project is meant to be sort of a proof that I understand best programming practices and can implement various patterns. The turn system utilizes observer pattern, turns and grid functionality operate using singletons, and strategy pattern is the planned layout for the weapon system. More patterns may come to be implemented by the game's release. 
+* **Programming Patterns:** Beyond the gameplay mechanics, this project is meant to be sort of a proof that I understand best programming practices and can implement various patterns. The turn system utilizes observer pattern, turns and grid functionality operate using singletons, and strategy pattern is the planned layout for the weapon system. More patterns may come to be implemented by the game's release. More info about the code organization is in the following section.
+
+### Code Organization:
+
+Here is a class diagram illustrating the main class systems and dependencies I've built so far, with dependencies (references, etc) in the form of blue arrows:
+
+![Class Diagram](https://i.imgur.com/KQ5RjHj.png)
+
+As you can see, the main structure of my code aside from the weapon system is the use of central "manager" classes, TurnManager being a singleton and UnityGridManager existing in-scene in Unity, to reduce the uncertainty of dependencies. The main gameplay functionality is the responsibility of those classes which depend on TurnManager to determine their behavior. The GridManager's main functions are to build the grid and place players on it, storing relevant information for grid movement.
+
+The weapon system utilizes strategy pattern, with weapons deriving from IWeapon and implementing their own behavior on top of the default behaviors for aiming and firing.
+
+I also intend on building a command pattern to replace the InputHandler with, hence its separation from the rather specific movement classes. This will require a good deal of refactoring.
+
+I had a pretty clear purpose for most of these classes when I started in on the project, but the number of dependencies is mounting. I'm always brainstorming where I can implement new patterns and practices, but I consider this a good start.
 
 ### Known Next Mechanics to Implement:
 
