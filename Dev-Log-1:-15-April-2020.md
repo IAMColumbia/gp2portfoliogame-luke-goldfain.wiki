@@ -42,7 +42,9 @@ I had a pretty clear purpose for most of these classes when I started in on the 
 
 * More interesting terrain with peaks and valleys
 
-* Visual Clarity in Vertical Slice Movement (boundary lines, line renderers and/or shaders on terrain)
+* Visual Clarity in Vertical Slice Movement:
+   - Boundary walls
+   - Line renderers and/or shaders on terrain to show the current line of terrain
 
 * Movement Limit for Grid-Based Movement
 
