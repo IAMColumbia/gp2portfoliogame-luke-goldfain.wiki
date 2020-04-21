@@ -50,7 +50,10 @@ I had a pretty clear purpose for most of these classes when I started in on the 
 
 * Time Limit for Vertical Slice Movement
 
-* More Weapons! (grenade, cluster bomb)
+* More Weapons! 
+   - Grenade
+   - Cluster bomb
+   - Others?
 
 * Cleaner Turn System:
    - Abstracted decorated scripts with "state", which Monobehaviour scripts have reference to
