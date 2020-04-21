@@ -49,3 +49,7 @@ I had a pretty clear purpose for most of these classes when I started in on the 
 * Time Limit for Vertical Slice Movement
 
 * More Weapons! (grenade, cluster bomb)
+
+* Cleaner Turn System:
+   - Abstracted decorated scripts with "state", which Monobehaviour scripts have reference to
+   - Active characters (the abstracted objects, NOT the GameObjects) placed in an OrderedList that the turn manager iterates through, updating the state of each object
